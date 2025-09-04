@@ -1,0 +1,43 @@
+{
+  "LoginPage": {
+    "_package": "com.demo.sauce.pages",
+    "_url": "https://www.saucedemo.com/v1/",
+    "elements": [
+      {
+        "name": "username",
+        "xpath": "//input[@id='user-name']",
+        "type": "generic"
+      },
+      {
+        "name": "password",
+        "xpath": "//input[@id='password']",
+        "type": "generic"
+      },
+      {
+        "name": "loginButton",
+        "xpath": "//input[@id='login-button']",
+        "type": "button"
+      },
+      {
+        "name": "errorMessage",
+        "xpath": "//div[contains(@class,'error') or contains(@class,'error-message') or contains(@class,'error-message-container')]//h3",
+        "type": "generic"
+      }
+    ]
+  },
+  "InventoryPage": {
+    "_package": "com.demo.sauce.pages",
+    "elements": [
+      {
+        "name": "products",
+        "xpath": "//div[contains(@class,'inventory_list')]//div[contains(@class,'inventory_item')]",
+        "type": "list"
+      },
+      {
+        "name": "pageTitle",
+        "xpath": "//*[normalize-space(text())='Products' or contains(@class,'product_label')]",
+        "type": "generic"
+      }
+    ]
+  }
+}
